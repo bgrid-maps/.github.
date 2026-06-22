@@ -12,7 +12,7 @@ Contact: info@bgrid.org
 
 Short list of public repositories hosted in this organization (links on GitHub):
 
-- `bgrid` — Core project (fork of kudelink/bgrid). Engine and core components of the system. (License: AGPL-3.0)
+- `bgrid` — Core project (fork of kudelink/bgrid). Engine and core components of the system. (License: Apache 2.0)
 - `bgrid-python` — Python tools and bindings for working with Bgrid.
 - `bgrid-esp32` — Code for ESP32 devices / embedded clients in C++.
 - `bgrid-js` — Code for Javascript.
