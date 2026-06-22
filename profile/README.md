@@ -29,7 +29,7 @@ For the full list and updated descriptions visit: https://github.com/bgrid-maps
 3. Fork the repository, create a branch for your change, and submit a pull request describing the change.
 
 ## Licenses
-Each repository may have its own license. Check the `LICENSE` file in the respective repository. Licenses used in the organization include MIT and AGPL-3.0.
+Each repository may have its own license. Check the `LICENSE` file in the respective repository. Licenses used in the organization include MIT and Apache 2.0.
 
 ## Additional information
 
